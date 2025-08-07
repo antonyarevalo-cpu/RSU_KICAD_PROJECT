@@ -1,0 +1,140 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "5685fb8f-0e42-4cf6-a65c-e0d7f9156614")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 138.43 88.9)
+		(size 26.67 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "7ec08d74-c9b3-42e6-9480-c3dbf963b14c")
+		(property "Sheetname" "OUPUTS_COUPLING"
+			(at 138.43 88.1884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "OUTPUTS_COUPLING.kicad_sch"
+			(at 138.43 109.8046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PCB_PRINCIPAL"
+				(path "/5685fb8f-0e42-4cf6-a65c-e0d7f9156614"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 38.1 48.26)
+		(size 21.59 13.97)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "91146a48-a879-42c1-b5cc-b56b3089db34")
+		(property "Sheetname" "AC-DC POWER"
+			(at 38.1 47.5484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "AC-DC_POWER.kicad_sch"
+			(at 38.1 62.8146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PCB_PRINCIPAL"
+				(path "/5685fb8f-0e42-4cf6-a65c-e0d7f9156614"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 133.35 49.53)
+		(size 26.67 13.97)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "ed92a130-674b-4755-be1c-3fda5b1c44da")
+		(property "Sheetname" "INPUTS_COUPLING"
+			(at 133.35 48.8184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "INPUTS_COUPLING.kicad_sch"
+			(at 133.35 64.0846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PCB_PRINCIPAL"
+				(path "/5685fb8f-0e42-4cf6-a65c-e0d7f9156614"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
