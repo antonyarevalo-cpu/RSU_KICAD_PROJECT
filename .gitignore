@@ -1,0 +1,8 @@
+*.bak
+*.backup
+*.tmp
+*.kicad_sch-bak
+*.kicad_pcb-bak
+_autosave*
+sym-lib-table~
+fp-info-cache
